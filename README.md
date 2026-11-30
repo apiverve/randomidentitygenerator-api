@@ -1,6 +1,6 @@
 # [Random Identity Generator API](https://apiverve.com/marketplace/randomidentitygenerator?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Random Identity Generator creates synthetic user profiles with realistic names, usernames, email addresses, phone numbers, and gender attributes. Paid plans add batch generation, birthdates, company details, and AI-generated avatars.
+Random Identity Generator creates fictional test profiles with realistic names, usernames, email addresses, phone numbers, and gender attributes. Paid plans add batch generation, birthdates, company details, and AI-generated avatars. For test data, demos and mock-ups only.
 
 The Random Identity Generator API provides a simple, reliable way to integrate random identity generator functionality into your applications. Built for developers who need production-ready random identity generator capabilities without the complexity of building from scratch.
 

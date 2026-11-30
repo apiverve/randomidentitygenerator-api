@@ -2,10 +2,10 @@ openapi: 3.0.4
 info:
   title: Random Identity Generator
   description: >-
-    Random Identity Generator creates synthetic user profiles with realistic
+    Random Identity Generator creates fictional test profiles with realistic
     names, usernames, email addresses, phone numbers, and gender attributes.
     Paid plans add batch generation, birthdates, company details, and
-    AI-generated avatars.
+    AI-generated avatars. For test data, demos and mock-ups only.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support

@@ -1,6 +1,6 @@
 # Random Identity Generator API
 
-Random Identity Generator creates synthetic user profiles with realistic names, usernames, email addresses, phone numbers, and gender attributes. Paid plans add batch generation, birthdates, company details, and AI-generated avatars.
+Random Identity Generator creates fictional test profiles with realistic names, usernames, email addresses, phone numbers, and gender attributes. Paid plans add batch generation, birthdates, company details, and AI-generated avatars. For test data, demos and mock-ups only.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/randomidentitygenerator.svg)](https://www.npmjs.com/package/@apiverve/randomidentitygenerator)
 

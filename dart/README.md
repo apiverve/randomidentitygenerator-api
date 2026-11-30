@@ -1,6 +1,6 @@
 # Random Identity Generator API - Dart/Flutter Client
 
-Random Identity Generator creates synthetic user profiles with realistic names, usernames, email addresses, phone numbers, and gender attributes. Paid plans add batch generation, birthdates, company details, and AI-generated avatars.
+Random Identity Generator creates fictional test profiles with realistic names, usernames, email addresses, phone numbers, and gender attributes. Paid plans add batch generation, birthdates, company details, and AI-generated avatars. For test data, demos and mock-ups only.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_randomidentitygenerator.svg)](https://pub.dev/packages/apiverve_randomidentitygenerator)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_randomidentitygenerator: ^1.2.6
+  apiverve_randomidentitygenerator: ^1.2.7
 ```
 
 Then run:
